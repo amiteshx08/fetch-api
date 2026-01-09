@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name":"Alex Periera",
+        "email":"alex@ufc.com"
+    },
+    {
+        "id": 2,
+        "name":"Dan The Hangman",
+        "email":"dan@ufc.com"
+    },
+    {
+        "id": 3,
+        "name":"Paddy Baddy",
+        "email":"scouser@ufc.com"
+    }
+]
